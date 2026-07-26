@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bernard BFC Boutique - Bois de Chauffage</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+        body { background: #f5f1e8; color: #333; line-height: 1.6; }
+        header { background: #8B4513; color: white; padding: 30px 20px; text-align: center; }
+        header h1 { font-size: 28px; margin-bottom: 10px; }
+        nav { background: #5C3317; padding: 12px; text-align: center; position: sticky; top: 0; }
+        nav a { color: white; margin: 0 12px; text-decoration: none; font-weight: bold; }
+        section { background: white; padding: 30px 20px; margin: 20px auto; max-width: 900px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .produit-img { width: 100%; border-radius: 10px; margin: 15px 0; }
+        h2 { color: #8B4513; margin-bottom: 15px; }
+        ul { list-style: none; padding-left: 0; }
+        ul li { padding: 8px 0; font-size: 18px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        td { padding: 12px; border-bottom: 1px solid #ddd; font-size: 16px; }
+        td:last-child { text-align: right; font-weight: bold; color: #8B4513; }
+        form { display: flex; flex-direction: column; gap: 15px; }
+        input, select, textarea { padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-size: 16px; }
+        .btn-zangui { background: #0088cc; color: white; padding: 15px; text-decoration: none; border-radius: 8px; display: block; text-align: center; font-weight: bold; font-size: 18px; border: none; cursor: pointer; }
+        .btn-zangui:hover { background: #006699; }
+        footer { text-align: center; padding: 25px; background: #5C3317; color: white; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🪵 BERNARD BFC BOUTIQUE</h1>
+        <p>Vente et livraison de bois de chauffage partout</p>
+    </header>
+
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#produits">Produits</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#commande">Commander</a>
+    </nav>
+
+    <!-- SECTION ACCUEIL -->
+    <section id="accueil">
+        <h2>Livraison partout 🚚</h2>
+        <img src="https://images.pexels.com/photos/534119/pexels-photo-534119.jpeg" alt="Stock de bois" class="produit-img">
+        <p>Bois de chauffage sec, prêt à l'emploi. Qualité garantie. Paiement par ticket, virement ou à la livraison.</p>
+        <a class="btn-zangui" href="https://services.zangi.com/dl/conversation/9800834905" target="_blank">
+            📱 Contactez-nous sur Zangui
+        </a>
+    </section>
+
+    <!-- SECTION PRODUITS -->
+    <section id="produits">
+        <h2>Nos Produits</h2>
+        <ul>
+            <li>🪵 <b>Sac de bois</b> - Parfait pour l'appoint</li>
+            <li>🪵 <b>Fagot</b> - Pour allumage rapide</li>
+            <li>🪵 <b>Stère</b> - Le meilleur rapport qualité/prix</li>
+        </ul>
+        <img src="https://images.pexels.com/photos/1425299/pexels-photo-1425299.jpeg" alt="Stère de bois" class="produit-img">
+    </section>
+
+    <!-- SECTION TARIFS -->
+    <section id="tarifs">
+        <h2>Nos Tarifs</h2>
+        <table>
+            <tr><td>1 stère</td><td>40 €</td></tr>
+            <tr><td>10 stères</td><td>400 €</td></tr>
+            <tr><td>15 stères</td><td>600 €</td></tr>
+            <tr><td>30 stères</td><td>1 000 €</td></tr>
+            <tr><td>60 stères</td><td>1 900 €</td></tr>
+            <tr><td>115 stères</td><td>3 800 €</td></tr>
+        </table>
+        <p><b>🚚 Livraison partout incluse</b></p>
+    </section>
+
+    <!-- SECTION COMMANDE ZANGUI -->
+    <section id="commande">
+        <h2>Faire votre commande sur Zangui</h2>
+        <p>1. Remplissez le formulaire <br> 2. Cliquez et envoyez <br> 3. On vous répond avec le ticket</p>
+        
+        <form id="formDevis">
+            <label>Nom et Prénom :</label>
+            <input type="text" id="nom" required>
+
+            <label>Votre Téléphone :</label>
+            <input type="tel" id="tel" required>
+
+            <label>Ville + Adresse livraison :</label>
+            <input type="text" id="adresse" required>
+
+            <label>Produit :</label>
+            <select id="produit">
+                <option>Sac de bois</option>
+                <option>Fagot</option>
+                <option>1 Stère - 40€</option>
+                <option>10 Stères - 400€</option>
+                <option>15 Stères - 600€</option>
+                <option>30 Stères - 1000€</option>
+                <option>60 Stères - 1900€</option>
+                <option>115 Stères - 3800€</option>
+            </select>
+
+            <label>Infos supplémentaires :</label>
+            <textarea id="details" placeholder="Date souhaitée..."></textarea>
+            
+            <button type="button" class="btn-zangui" onclick="envoyerZangui()">Envoyer sur Zangui 📱</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>📞 Zangui : 98-00-83-49-05</p>
+        <p>💰 Paiement : Ticket / Virement / À la livraison</p>
+        <p>© 2026 Bernard BFC Boutique</p>
+    </footer>
+
+<script>
+function envoyerZangui() {
+    let nom = document.getElementById('nom').value;
+    let tel = document.getElementById('tel').value;
+    let adresse = document.getElementById('adresse').value;
+    let produit = document.getElementById('produit').value;
+    let details = document.getElementById('details').value;
+    
+    if(nom === "" || tel === "" || adresse === "") {
+        alert("Merci de remplir Nom, Téléphone et Adresse");
+        return;
+    }
+
+    let message = `*COMMANDE BERNARD BFC*%0A%0A`+
+                  `*Nom:* ${nom}%0A`+
+                  `*Tel:* ${tel}%0A`+
+                  `*Adresse:* ${adresse}%0A`+
+                  `*Produit:* ${produit}%0A`+
+                  `*Infos:* ${details}`;
+                  
+    window.open(`https://services.zangi.com/dl/conversation/9800834905?text=${message}`, '_blank');
+}
+</script>
+
+</body>
+</html>
