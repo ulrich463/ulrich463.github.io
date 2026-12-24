@@ -31,7 +31,7 @@ body{background:#f2f2f2}
 <div style="padding:15px"><button class="btn-big">▶ REGARDER</button></div>
 <script>
 let fait=0;let liste=document.getElementById("liste");
-for(let i=1;i<=15;i++){liste.innerHTML+=`<div class="video"><div style="display:flex;align-items:center;gap:10px"><div class="thumb">▶</div><div><b>Vidéo ${i}</b><br><small>+1500 FCFA</small></div></div><button class="btn-regarder" onclick="regarder(this)">Regarder</button></div>`}
+for(let i=1;i<=15;i++){liste.innerHTML+=`<div class="video"><div style="display:flex;align-items:center;gap:10px"><div class="thumb">▶</div><div><b>Vidéo ${i}</b><br><small>+15500 FCFA</small></div></div><button class="btn-regarder" onclick="regarder(this)">Regarder</button></div>`}
 function regarder(btn){if(btn.innerText==="Fait ✓")return;btn.innerText="Fait ✓";btn.style.background="gray";fait++;document.getElementById("fait").innerText=fait;let pop=document.getElementById("popup");pop.style.display="block";setTimeout(()=>{pop.style.display="none"},2000)}
 </script>
 </body>
